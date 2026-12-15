@@ -84,13 +84,13 @@ nav{font-size:14px}
 .senha{background:linear-gradient(130deg,#422a80,#8154ce);color:white}
 .senha:before{background:repeating-radial-gradient(circle at 60% 52%,transparent 0 12px,#d5bcff50 13px 14px);transform:rotate(-35deg)}
 .senha strong{font-size:clamp(32px,7vw,54px)}
+.raizes{background:linear-gradient(135deg,#682e26,#9b5035);color:#fff1ce}
+.raizes:before{background:repeating-linear-gradient(90deg,transparent 0 25px,#ffca7a30 25px 26px),repeating-linear-gradient(0deg,transparent 0 25px,#ffca7a30 25px 26px);transform:rotate(-18deg)}
+.raizes strong{max-width:12ch;text-align:center}
 @media(min-width:1050px){
-  .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
   .cards strong{font-size:clamp(36px,4vw,56px)}
   .cards .senha strong{font-size:clamp(32px,3.6vw,50px)}
   .cards h3{font-size:clamp(19px,1.8vw,24px)}
   .cards .art{height:min(17vw,230px)}
-}
-@media(min-width:801px) and (max-width:1049px){
-  .cards article:last-child{grid-column:1/-1}
 }
