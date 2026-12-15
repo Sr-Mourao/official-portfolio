@@ -94,3 +94,10 @@ nav{font-size:14px}
   .cards h3{font-size:clamp(19px,1.8vw,24px)}
   .cards .art{height:min(17vw,230px)}
 }
+
+.header-actions{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
+@media(min-width:801px){.header-actions{margin-inline-start:0}}
+.language-toggle{min-width:44px;min-height:44px;padding:0 9px;border:1px solid #455052;border-radius:9px;background:transparent;color:#ced7d7;font:700 13px Arial,sans-serif;cursor:pointer}
+.language-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.language-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:410px){.header-actions{gap:6px}}
