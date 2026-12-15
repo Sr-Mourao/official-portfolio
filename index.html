@@ -1,35 +1,46 @@
-<!DOCTYPE html>
-<html lang="pt">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="icon" href="./image/foguete.png" type="image/png">
-    <title>Felipe Mourão</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Felipe Mourão | Desenvolvedor Full Stack</title>
+<meta name="description" content="Portfólio de Felipe Ramos Mourão, desenvolvedor Full Stack em Curitiba. APIs em Node.js, monitoramento ambiental em tempo real e integrações de pagamento.">
+<meta name="theme-color" content="#0b1012">
+<link rel="canonical" href="https://mouraocode.com.br/">
+<link rel="icon" href="marca.svg">
+<link rel="stylesheet" href="portfolio.css">
 </head>
-
-<body>
-    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-center ">
-        <p class="text-xl mb-1">Olá, visitante! 👍</p>
-        <h1 id="animate-text" class="text-6xl font-bold mb-3">Sou o Felipe Mourão</h1>
-        <p class="text-xl mb-3">Desenvolvedor Full Stack</p>
-        <a href="./home-page.html"
-            class="bg-gray-800 hover:bg-gray-700 text-white font-medium py-2 px-6 border border-gray-600 rounded-lg shadow-md inline-flex items-center space-x-2 transition duration-200 ease-in-out">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 fill-current" viewBox="0 0 24 24">
-                <path d="M8 5v14l11-7L8 5z" />
-            </svg>
-            Get Started
-        </a>
-    </div>
-    <div id="particles-js" class="bg-gray-900 w-screen h-screen"></div>
-
-    <script src="./particles/index.js"></script>
-    <script src="./particles/app.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
-    <script src="./scripts/gsap.js"></script>
-    </script>
-</body>
-
-</html>
+<body id="inicio">
+<header><a class="logo" href="#inicio"><img src="marca.svg" width="33" height="33" alt="">mourao<span>code</span></a>
+<nav><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#contatos">Contato</a></nav>
+<a class="cv" href="felipemourao.pdf" download>Currículo <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></header>
+<main>
+<section id="sobre-mim" class="hero">
+<figure><img src="terreno.svg" alt=""><figcaption>01 / RELEVO &nbsp; + &nbsp; 25°25′ S &nbsp; 49°16′ O</figcaption></figure>
+<div class="intro">
+<small><i></i> Curitiba, PR · Brasil</small>
+<h1>Felipe Mourão<span>.</span></h1>
+<h2>Desenvolvedor Full Stack</h2>
+<p>Desenvolvo APIs e aplicações web com Node.js e TypeScript. Trabalho com sistemas de monitoramento em tempo real, integrações de pagamento e infraestrutura na AWS.</p>
+<div class="actions"><a class="button" href="#projetos">Ver projetos <b>↓</b></a><a href="https://github.com/Sr-Mourao">GitHub ↗</a><a href="https://linkedin.com/in/srmourao">LinkedIn ↗</a></div>
+</div></section>
+<section id="projetos"><small>01 / Portfólio</small><h2>Projetos selecionados</h2>
+<div class="cards">
+<article><a href="https://prefeitura.poa.br/poaclima/"><div class="art clima"><strong>POA Clima</strong></div><h3>Monitoramento ambiental <span>↗</span></h3></a>
+<p>Na Helper, desenvolvo e mantenho sistemas que a Defesa Civil de Porto Alegre usa para acompanhar o clima e os níveis dos rios em tempo real.</p>
+<small>Helper Tecnologia · Backend</small></article>
+<article><a href="https://senhadigital.com.br/"><div class="art senha"><strong>Senha Digital</strong></div><h3>Certificação digital <span>↗</span></h3></a>
+<p>Desenvolvi o portal de renovação de certificados digitais e integrei a loja virtual a serviços de emissão de certificados, gateways de pagamento e emissão automática de NFS-e.</p>
+<small>Senha Digital · Full Stack</small></article>
+<article><a href="https://bikepolo.com.br/"><div class="art bike"><strong>Bike Polo</strong></div><h3>Plataforma da comunidade <span>↗</span></h3></a>
+<p>Criei a plataforma para organizar jogadores e equipes de bike polo. Implementei o login com Google, o envio de e-mails e o ambiente de produção.</p>
+<small>Projeto próprio · Full Stack</small></article>
+</div></section>
+<section id="experiencia"><small>02 / Trajetória</small><h2>Experiência</h2>
+<div class="job"><time>mar 2025 — atual</time><div><h3>Helper Tecnologia</h3><em>Desenvolvedor Full Stack</em><p>Desenvolvo APIs com Node.js, NestJS e TypeScript para segurança pública e monitoramento ambiental. Investigo incidentes em produção e gargalos em consultas PostgreSQL e TimescaleDB. Também lidero o planejamento técnico da equipe.</p></div></div>
+<div class="job"><time>out 2022 — abr 2025</time><div><h3>Senha Digital</h3><em>Estagiário Full Stack → Desenvolvedor Full Stack</em><p>Desenvolvi lojas virtuais e sistemas internos com Vue.js e Node.js. Integrei gateways de pagamento, automatizei a emissão de notas fiscais e implementei a divisão de pagamentos entre parceiros.</p></div></div></section>
+<section id="contatos"><small>03 / Contato</small><h2>Vamos conversar?</h2>
+<a class="email" href="mailto:felipemourao6124@gmail.com">felipemourao6124@gmail.com ↗</a>
+<div class="actions"><a href="https://wa.me/5596999073223">WhatsApp ↗</a><a href="https://linkedin.com/in/srmourao">LinkedIn ↗</a><a href="https://github.com/Sr-Mourao">GitHub ↗</a></div></section>
+</main><footer>Felipe Ramos Mourão<a href="#inicio">Voltar ao topo ↑</a></footer>
+</body></html>
