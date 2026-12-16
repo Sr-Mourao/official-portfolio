@@ -13,7 +13,7 @@
 <body id="inicio">
 <header><a class="logo" href="#inicio"><img src="marca.svg" width="33" height="33" alt="">mourao<span>code</span></a>
 <nav><a href="#projetos" data-pt="Projetos">Projects</a><a href="#experiencia" data-pt="Experiência">Experience</a><a href="#contatos" data-pt="Contato">Contact</a></nav>
-<div class="header-actions"><button type="button" id="language-toggle" class="language-toggle" aria-label="Switch to Portuguese" hidden>PT</button><a class="cv" href="felipemourao.pdf" download data-pt="Currículo ">Résumé <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div></header>
+<div class="header-actions"><button type="button" id="language-toggle" class="language-toggle" aria-label="Switch to Portuguese" hidden>PT</button><a class="cv" id="resume-download" href="felipemourao-en.pdf" data-pt-href="felipemourao.pdf" download data-pt="Currículo ">Résumé <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div></header>
 <main>
 <section id="sobre-mim" class="hero">
 <figure><img src="terreno.svg" alt=""><figcaption data-pt="01 / RELEVO &nbsp; + &nbsp; 25°25′ S &nbsp; 49°16′ O">01 / TERRAIN &nbsp; + &nbsp; 25°25′ S &nbsp; 49°16′ W</figcaption></figure>
@@ -49,6 +49,8 @@
 <script>
 (() => {
   const toggle = document.getElementById('language-toggle');
+  const resume = document.getElementById('resume-download');
+  const englishResume = resume.getAttribute('href');
   const description = document.querySelector('meta[name="description"]');
   const englishTitle = document.title;
   const englishDescription = description.content;
@@ -62,6 +64,7 @@
   function setLanguage(language) {
     const portuguese = language === 'pt-BR';
     document.documentElement.lang = language;
+    resume.setAttribute('href', portuguese ? resume.dataset.ptHref : englishResume);
     for (const label of labels) label.node.nodeValue = portuguese ? label.portuguese : label.english;
     document.title = portuguese ? 'Felipe Mourão | Desenvolvedor Full Stack' : englishTitle;
     description.content = portuguese ? description.dataset.ptDescription : englishDescription;
